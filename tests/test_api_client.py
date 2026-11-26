@@ -1,4 +1,5 @@
 import pytest
+import requests
 from application.api_client import APIClient
 
 
